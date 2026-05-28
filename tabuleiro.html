@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+          href="styles.css">
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&display=swap"
+          rel="stylesheet">
+
+    <title>Tabuleiro do Jogo</title>
+
+</head>
+
+<body>
+
+    <!-- BOTÃO VOLTAR -->
+
+    <header>
+
+        <div class="previousPage">
+
+            <a href="regras.html"
+               class="circulo">
+
+                <img src="imagens/arrow-up.png"
+                     alt="Seta para cima"
+                     class="arrow">
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- TABULEIRO -->
+
+    <section class="tabuleiro">
+
+        <div class="gramado"
+             id="idGramado">
+
+
+
+            <!-- BURACO 1 -->
+
+            <div class="buraco"
+                 id="buraco1">
+
+                <img src="imagens/hole.png"
+                     alt="Buraco">
+
+                <img src="imagens/yoshi-head.png"
+                     class="yoshi"
+                     alt="Yoshi">
+
+            </div>
+
+
+
+            <!-- BURACO 2 -->
+
+            <div class="buraco"
+                 id="buraco2">
+
+                <img src="imagens/hole.png"
+                     alt="Buraco">
+
+                <img src="imagens/yoshi-head.png"
+                     class="yoshi"
+                     alt="Yoshi">
+
+            </div>
+
+
+
+            <!-- BURACO 3 -->
+
+            <div class="buraco"
+                 id="buraco3">
+
+                <img src="imagens/hole.png"
+                     alt="Buraco">
+
+                <img src="imagens/yoshi-head.png"
+                     class="yoshi"
+                     alt="Yoshi">
+
+            </div>
+
+
+
+            <!-- BURACO 4 -->
+
+            <div class="buraco"
+                 id="buraco4">
+
+                <img src="imagens/hole.png"
+                     alt="Buraco">
+
+                <img src="imagens/yoshi-head.png"
+                     class="yoshi"
+                     alt="Yoshi">
+
+            </div>
+
+
+
+            <!-- BURACO 5 -->
+
+            <div class="buraco"
+                 id="buraco5">
+
+                <img src="imagens/hole.png"
+                     alt="Buraco">
+
+                <img src="imagens/yoshi-head.png"
+                     class="yoshi"
+                     alt="Yoshi">
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PLACAR -->
+
+        <div class="pontos">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th colspan="2">
+
+                            Pontuação
+
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Acertos:</td>
+
+                        <td class="pontuacao"
+                            id="acertos">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td>Perdidos:</td>
+
+                        <td class="pontuacao"
+                            id="perdidos">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td>Errados:</td>
+
+                        <td class="pontuacao"
+                            id="errados">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td>Saldo:</td>
+
+                        <td class="pontuacao"
+                            id="saldo">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                            <img src="imagens/caractere_0.gif"
+                                 alt="0">
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td colspan="2">
+
+                            <button id="start">
+
+                                Start
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- BOTÃO PRÓXIMA PÁGINA -->
+
+    <footer>
+
+        <div class="nextPage">
+
+            <a href="recordes.html"
+               class="circulo">
+
+                <img src="imagens/arrow-down.png"
+                     alt="Seta para baixo"
+                     class="arrow">
+
+            </a>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

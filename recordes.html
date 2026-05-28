@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+          href="styles.css">
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&display=swap"
+          rel="stylesheet">
+
+    <title>Recordistas do Whac-A-Mole</title>
+
+</head>
+
+<body>
+
+
+
+    <!-- BOTÃO VOLTAR -->
+
+    <header>
+
+        <div class="previousPage">
+
+            <a href="tabuleiro.html"
+               class="circulo">
+
+                <img src="imagens/arrow-up.png"
+                     alt="Seta para cima"
+                     class="arrow">
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- RECORDES -->
+
+    <section class="records">
+
+        <div class="recordsBox">
+
+
+
+            <!-- TÍTULO -->
+
+            <h2 class="recordsTitle">
+
+                Records - Top 10
+
+            </h2>
+
+
+
+            <!-- TABELA -->
+
+            <table class="recordsTable">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Colocação</th>
+                        <th>Nome</th>
+                        <th>Pontos</th>
+                        <th>Data</th>
+
+                    </tr>
+
+                </thead>
+
+
+
+                <!-- RANKING DINÂMICO -->
+
+                <tbody id="rankingBody">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const tbody =
+        document.getElementById("rankingBody");
+
+
+
+        const ranking =
+        JSON.parse(localStorage.getItem("ranking")) || [];
+
+
+
+        ranking.forEach((jogador, index) => {
+
+            tbody.innerHTML += `
+            
+            <tr>
+
+                <td>${index + 1}</td>
+
+                <td>${jogador.nome}</td>
+
+                <td>${jogador.pontos}</td>
+
+                <td>${jogador.data}</td>
+
+            </tr>
+            
+            `;
+        });
+
+    </script>
+
+</body>
+
+</html>
